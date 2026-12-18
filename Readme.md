@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi there, I'm Ayesha Imtiaz</h1>
 
-<h3 align="center">Design Engineer & Begineer App Developer</h3>
+<h3 align="center">Design Engineer & App Developer</h3>
 
 ## About Me
 
